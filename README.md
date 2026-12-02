@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Emily, an Honours Mathematics student at the University of Waterloom specializing in combinatorics & optimization. I aim to create accssible software to explore mathematical ideas. 
+I'm Emily, an Honours Mathematics student at the University of Waterloo specializing in combinatorics & optimization. I aim to create accssible software to explore mathematical ideas. 
 
 <!--
 **emilyyjiang07/emilyyjiang07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
